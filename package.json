@@ -1,0 +1,9 @@
+{
+  "name": "dharanidhar-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Dharanidhar B - Full Stack Developer",
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html dist/index.html && cp index.html dist/dharanidhar-portfolio.html"
+  }
+}
